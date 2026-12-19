@@ -9,23 +9,23 @@ class Suraes < Formula
 
   on_macos do
     on_arm do
-      url "https://github.com/ilhamelmujib/suraes/releases/download/v0.5.0/suraes-0.5.0-aarch64-macos.tar.gz"
-      sha256 "ef5cf74057fbea9426a62657d01f037212aabc97dfe5c5e1e785dc26710957ae"
+      url "https://github.com/ilhamelmujib/suraes/releases/download/v0.6.0/suraes-0.6.0-aarch64-macos.tar.gz"
+      sha256 "fec84dae73ba5e63690579c891176601ca4b456d739e3ccea4f2b92e22a09dbb"
     end
     on_intel do
-      url "https://github.com/ilhamelmujib/suraes/releases/download/v0.5.0/suraes-0.5.0-x86_64-macos.tar.gz"
-      sha256 "53a1fc52ff4f2b387105894be62cf2cb6b7121e6416b03f5b5fe5ef74bd265ef"
+      url "https://github.com/ilhamelmujib/suraes/releases/download/v0.6.0/suraes-0.6.0-x86_64-macos.tar.gz"
+      sha256 "6ea4949ccad0b8751a69aa0c6fd3546687a9281e534a35764fb07c929e9a85b1"
     end
   end
 
   on_linux do
     on_arm do
-      url "https://github.com/ilhamelmujib/suraes/releases/download/v0.5.0/suraes-0.5.0-aarch64-linux.tar.gz"
-      sha256 "d3ca7ccbedf2ecf05fb08d2eba846dc8ef2e197b0e1dbf970dfecc0cfbe6cf24"
+      url "https://github.com/ilhamelmujib/suraes/releases/download/v0.6.0/suraes-0.6.0-aarch64-linux.tar.gz"
+      sha256 "2608e75a496194f70014bc6aa2ed0c5ff9744c67ccd34b831844e9dcda96ec6f"
     end
     on_intel do
-      url "https://github.com/ilhamelmujib/suraes/releases/download/v0.5.0/suraes-0.5.0-x86_64-linux.tar.gz"
-      sha256 "8e7c5e2267f37f58eb4f8344c3a7217865038387594e9f62a1a05c16fb13163f"
+      url "https://github.com/ilhamelmujib/suraes/releases/download/v0.6.0/suraes-0.6.0-x86_64-linux.tar.gz"
+      sha256 "302e10ca31326e91efa4bdf588718123acce6d8bb5509cbee222cf4423bc56d0"
     end
   end
 
